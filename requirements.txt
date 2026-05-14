@@ -1,0 +1,18 @@
+# PyTorch with CUDA 12.1
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+
+# Triton — Windows port on Windows, upstream on Linux/macOS
+triton-windows==3.6.0.post26 ; sys_platform == "win32"
+triton==3.1.0               ; sys_platform != "win32"
+
+# HuggingFace stack
+transformers==5.5.4
+accelerate>=1.0.0
+huggingface_hub>=1.0.0
+safetensors>=0.4.0
+
+# Quantisation / formats / data
+gguf>=0.18.0
+numpy>=1.26,<2.0
+datasets>=4.0.0     # only needed for ternarize_recover.py calibration / wikitext eval

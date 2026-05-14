@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+build/
+dist/
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Model weights and binary artefacts (large — do NOT commit)
+models/
+*.safetensors
+*.bin
+*.gguf
+*.gguf.json
+*.pt
+*.pth
+*.ckpt
+
+# Logs and caches
+logs/
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Jupyter
+.ipynb_checkpoints/
